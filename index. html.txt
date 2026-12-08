@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بحث عن منصات التعليم الإلكتروني</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- رأس الصفحة -->
+    <header class="hero-card">
+      <span class="badge">مقرر منصات التعليم الإلكتروني</span>
+      <h1>منصات التعليم الإلكتروني: المفهوم، الأنواع، والأهمية</h1>
+      <p class="subtitle">
+        دراسة مبسطة حول التحول الرقمي في التعليم ودور المنصات التعليمية الحديثة في تطوير العملية التعليمية.
+      </p>
+
+      <!-- قسم التفاعل المطلوب بـ JavaScript -->
+      <div class="interactive-panel">
+        <div class="btn-group">
+          <button id="welcome-btn" type="button">اضغط للترحيب</button>
+          <button id="theme-btn" type="button" class="btn-outline">تغيير لون الخلفية</button>
+          <button id="toggle-tips-btn" type="button" class="btn-outline">إظهار نصائح التعلم الذاتي</button>
+        </div>
+        <div id="welcome-output" class="welcome-box" role="status" aria-live="polite"></div>
+      </div>
+    </header>
+
+    <!-- القسم الأول: المقدمة -->
+    <section class="card">
+      <h2>1. مفهوم منصات التعليم الإلكتروني</h2>
+      <p>
+        منصات التعليم الإلكتروني (E-Learning Platforms) هي بيئات رقمية تفاعلية عبر الإنترنت تتيح للمعلمين والمتعلمين التواصل، ومشاركة المحتوى التعليمي، وإدارة الدورات التدريبية والاختبارات عن بُعد بمرونة عالية دون التقيد بالمكان أو الزمان.
+      </p>
+      <figure class="media-box">
+        <img
+          src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&w=1000&q=80"
+          alt="التعلم الإلكتروني عبر الحاسوب والإنترنت"
+        />
+        <figcaption>شكل (1): توظيف التقنية والمنصات الرقمية في دعم التعليم الحديث.</figcaption>
+      </figure>
+    </section>
+
+    <!-- القسم الثاني: أبرز أنواع المنصات -->
+    <section class="card">
+      <h2>2. أبرز أنواع منصات التعليم الإلكتروني</h2>
+      <ul class="styled-list">
+        <li>
+          <strong>أنظمة إدارة التعلم (LMS):</strong> مثل <em>Moodle</em> و<em>Google Classroom</em>، وتُستخدم في المدارس والجامعات لتنظيم المقررات والواجبات والتقييمات.
+        </li>
+        <li>
+          <strong>منصات المساقات الجماعية المفتوحة (MOOCs):</strong> مثل <em>Coursera</em> و<em>edX</em>، وتقدم دورات أكاديمية ومهنية من جامعات عالمية.
+        </li>
+        <li>
+          <strong>المنصات العربية للتعليم المفتوح:</strong> مثل <em>إدراك</em> و<em>رواق</em>، وتوفر محتوى عربي مجاني في مختلف التخصصات.
+        </li>
+      </ul>
+    </section>
+
+    <!-- القسم الثالث: جدول مقارنة -->
+    <section class="card">
+      <h2>3. مقارنة بين أشهر منصات التعليم الإلكتروني</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>اسم المنصة</th>
+              <th>النوع / التصنيف</th>
+              <th>أبرز المميزات</th>
+              <th>الفئة المستهدفة</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Google Classroom</td>
+              <td>نظام إدارة تعلم (LMS)</td>
+              <td>سهولة الاستخدام، التكامل مع Google Drive، مجاني للمؤسسات التعليمية</td>
+              <td>المدارس والجامعات</td>
+            </tr>
+            <tr>
+              
